@@ -1,0 +1,24 @@
+# Generic Media Extraction Pipeline — Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core (required) ───────────────────────────────────────────────────────────
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0                    # fast HTML parser for BeautifulSoup
+python-dateutil>=2.9         # flexible date parsing
+trafilatura>=1.9             # best-in-class article text extraction
+
+# ── Structured data parser (strongly recommended) ─────────────────────────────
+extruct>=0.17                # extracts JSON-LD, OpenGraph, microdata, Dublin Core
+
+# ── Dedicated news extractors (install at least one) ─────────────────────────
+newspaper4k>=0.9.3           # maintained fork of newspaper3k  (import: newspaper)
+goose3>=3.1                  # secondary news/blog extractor
+
+# ── Batch crawler dependencies ────────────────────────────────────────────────
+pandas>=2.0
+
+# ── Optional: Selenium fallback for JS-heavy sites ───────────────────────────
+# Uncomment if you need to handle JavaScript-rendered pages:
+# selenium>=4.20
+# webdriver-manager>=4.0     # auto-installs correct ChromeDriver version

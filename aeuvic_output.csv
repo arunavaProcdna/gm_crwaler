@@ -1,0 +1,71 @@
+link,title,published_date,author,article_text,extraction_method,error
+https://www.psychiatrist.com/news/what-makes-science-trustworthy/,What Makes Science Trustworthy?,2026-02-12T00:00:00,Denis Storey,"Science has been under siege for a while now.
+Throw the advent of artificial intelligence into the mix, and mounting evidence that coordinated scientific fraud appears to be accelerating at industrial scale, a new paper in Proceedings of the National Academy of Sciences poses an increasingly relevant question: What makes research trustworthy?
+It’s not an abstract question. A late 2025 PNAS analysis documented an insidious network of paper mills, brokers, and complicit editors collaborating to publish fraudulent work across multiple ”scientific” journals. Researchers report that they pushed papers through in batches, and sometimes even resorted to “journal hopping” when oversight tightened.
+Worse still, their data hints that suspected fraudulent publications are cropping up much faster than legitimate science, outpacing traditional safeguards such as retractions and journal de-indexing.
+“If these trends are not stopped, science is going to be destroyed,” Northwestern University data scientist Luís A. Nunes Amaral told The New York Times. “Science relies on trusting what others did, so you do not have to repeat everything.”
+A Matter of Trust
+It’s under these clouds of doubt that Brian Nosek, co-founder and executive director of the Center for Open Science and his colleagues at the National Academies of Sciences, Engineering, and Medicine, argues that these debates focus on the wrong signals.
+Instead of leaning on prestige or publication counts, the authors propose a practical framework for evaluating what makes research findings trustworthy.
+The researchers start by identifying seven core components. Whether research is:
+- Accountable,
+- Evaluable,
+- Evaluated,
+- Well-formulated,
+- Controls bias,
+- Reduces error, and is
+- Well-calibrated (whether the evidence supports the claims).
+And “trustworthy” doesn’t necessarily mean “true.” Science advances through critique and corrections – all while swimming through uncertainty. Trustworthy findings are those that contribute to that process. And that holds even if subsequent research revises or upends those conclusions.
+A Systemswide View of Trust
+Instead of just looking at individual studies, the proposed framework adopts a systems perspective. Within that trustworthiness runs through three interconnected levels: the research itself, the researchers conducting it, and the institutions that shape incentives and provide oversight.
+Accountability starts with ethical safeguards, conflict-of-interest disclosures, and proper attribution of contributions. Transparent reporting of funding sources and affiliations allows readers to assess potential bias. Institutions reinforce accountability through training, oversight mechanisms, and promotion criteria that elevates rigor over novelty.
+Evaluability follows. Research must remain open to inspection. Sharing data, methods, materials, and code enables others to properly assess reproducibility and reliability. Publishing a paper, the authors note, isn’t enough. Transparency must extend throughout the underlying process.
+Then comes evaluation. Independent peer review, replication, and public scholarly debate help drive alternative explanations and fix errors.
+The paper highlights innovations such as Registered Reports, which shift editorial focus toward methodological quality.
+Designing for Accuracy
+The framework also stresses methodological rigor. Controlling bias demands tools such as randomization, blinding, preregistration, and validated measurement instruments. These curb systematic distortions that can skew findings.
+Reducing error focuses on precision and reliability. Adequate sample sizes, instrument calibration, and statistical power remain essential for separating the signals from the noise. Underpowered studies drive up the risk of false positives while eroding confidence in findings.
+Finally, well-calibrated claims ensure that the conclusions don’t ever outpace the evidence. Researchers should communicate uncertainty clearly and while overstating implications. Institutions can support this by rewarding methodological strength over sensational headlines.
+Moving Beyond Prestige
+The authors’ central critique is the scientific community’s reliance (maybe overreliance?) on proxy indicators. We all treat publication in a peer-reviewed journal as a de facto endorsement – seal of credibility that’s above reproach.
+Yet the rigors of peer review can vary as much as the peers themselves. And journal reputation remains an imperfect substitute for methodological quality.
+When we treat publication counts as little more than career currency, superficial markers of legitimacy can crowd out deeper markers of credibility. As such, the authors call for more direct, measurable signals – whether a study was preregistered, whether data are shared openly, whether claim limits are transparent – that reviewers can evaluate independently.
+Developing such indicators won’t be easy – or simple. They demand investment, validation, and careful deployment. But the alternative – traveling further down this road that leaves trust to intuition, prestige, or ideological alignment – carries even greater risks.
+In the end, the authors argue that trust in science can’t be handed out based on a brand name. Researchers must earn it through accountable processes, rigorous design, transparent scrutiny, and intellectual humility.",trafilatura+html_metadata_fallbacks,
+https://www.bloodcancerstoday.com/post/5-things-to-know-about-the-latest-advances-in-cellular-therapy-and-transplant,5 Things to Know About the Latest Advances in Cellular Therapy and Transplant | Blood Cancers Today,2026-04-10T00:00:00,Blood Cancers Today Staff Writers,"Cellular therapy is entering a new phase of precision and possibility across hematologic malignancies. While chimeric antigen receptor (CAR) T-cell therapy continues to redefine outcomes in diseases like lymphoma, investigators work to extend its impact into more challenging settings such as acute myeloid leukemia (AML), where progress has been slower. From novel targets and smarter trial design to practice-changing data that may shift the role of transplant, recent insights highlight both how far the field has come and where it is headed next.
+5 Things to Know About the Latest Advances in Cellular Therapy and Transplant
+1. A New Target in AML Could Unlock CAR T Success
+One of the biggest barriers in AML has been the lack of a consistent, targetable antigen, but that may be changing. Researchers are now exploring CD64 as a novel CAR T-cell target, particularly in patients resistant to standard therapies.
+“In individuals that are refractory to venetoclax-based therapies… there was this overexpression of this extracellular protein called CD64,” Mathew Angelos, MD, PhD of University of Colorado Anschutz explained to Blood Cancers Today, in an interview.
+Because CD64 appears broadly expressed in certain AML subsets, it may offer a more reliable entry point for CAR T-cell therapy.
+“It really led it to be a natural target that could be used for immunotherapies and also cellular therapies.”
+2. Smarter Trial Design Is Just as Important as the CAR Itself
+In AML, success may hinge not just on the engineered cells—but also on how they’re used.
+The upcoming CD64-directed CAR T trial incorporates refined patient selection and optimized preconditioning strategies.
+“This particular study, it’s not just about the CAR itself. It’s also about the lymphodepleting chemotherapy [and] the patient selection component,” Dr. Angelos said.
+Investigators are prioritizing patients with lower disease burden, where CAR T cells may function more effectively.
+Dr. Angelos stated: “We’re trying to capture patients that might have the lowest level of disease burdens because… CAR T cell products would work better when patients don’t have very high disease volumes.”
+3. AML Remains a Tough Frontier for Cellular Therapy
+Although CAR T has transformed lymphoma and multiple myeloma, AML has lagged behind—largely due to biological complexity.
+“Cellular therapies for diseases like AML have traditionally not worked very well.”
+The core challenge has been target heterogeneity.
+“We haven’t found a good homogeneous target… We think CD64 is one piece to that puzzle,” said Dr. Angelos.
+This underscores why even incremental advances in target discovery could be pivotal.
+4. CAR T Outperforms Transplant in Some Lymphomas
+In contrast to AML, CAR T-cell therapy is rapidly redefining standards in lymphoma—especially in earlier lines of treatment.
+The phase 3 ZUMA-7 trial marked a turning point, directly comparing CAR-T with chemotherapy followed by transplant.
+“CAR T-cell therapy is the preferable treatment to existing chemotherapy and transplant option, leading to remission and sustained remission,” Frederick Locke, MD, of Moffitt Cancer Center told Blood Cancers Today.
+Notably, the study demonstrated an overall survival advantage, according to Dr. Locke who stated, “Patients randomized to the CAR T-cell therapy arm had better overall survival.”
+This represents a major shift away from transplant as the default second-line approach in relapsed/refractory large B-cell lymphoma.
+5. The Future Lies in Understanding Why CAR T Fails
+Despite its success, CAR-T does not work for all patients, which makes translational research a critical next step.
+Efforts are increasingly focused on resistance mechanisms and next-generation therapies.
+“Using patient samples to figure out why CAR T-cell therapy doesn’t work for all patients… [and] to develop new CAR T-cell therapies that could work better,” Dr. Locke said.
+This work is deeply collaborative and multidisciplinary.
+“This recognition is a testament to the hundreds of people that are part of our cell therapy team,” he noted.
+Breakdown
+CAR T-cell therapy continues to expand rapidly across hematologic malignancies, with:
+- Breakthroughs in lymphoma challenging the role of transplant;
+- Emerging targets like CD64 offering new hope in AML; and
+- Trial design innovations improving real-world effectiveness.
+Together, these advances signal a shift from simply delivering cellular therapy to optimizing how, when, and for whom it is used.",trafilatura+html_metadata_fallbacks,
